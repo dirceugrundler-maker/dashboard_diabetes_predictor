@@ -1,6 +1,6 @@
 streamlit>=1.50
 numpy>=1.21
 pandas>=1.5
-scikit-learn>=1.6.1
+scikit-learn=1.6.1
 joblib
 
