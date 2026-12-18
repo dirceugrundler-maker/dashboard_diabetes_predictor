@@ -225,11 +225,11 @@ with st.form("diabetes_prediction_form"):
             help="0 = no high cholesterol (sem colesterol alto) | 1 = high cholesterol (com colesterol alto).",
         )
 
-        stroke = st.selectbox(
-            label="Stroke (Histórico de AVC)",
+        veggies = st.selectbox(
+            label="Veggies (Consumo de Vegetais)",
             options=list(BINARY_OPTIONS.keys()),
             format_func=lambda x: BINARY_OPTIONS[x],
-            help="(Ever told) you had a stroke: 0 = no | 1 = yes.",
+            help="Consume Vegetables 1 or more times per day: 0 = no | 1 = yes.",
         )
 
     with col2:
@@ -334,7 +334,7 @@ if submitted:
         "Income": int(income),
         "HighBP": int(high_bp),
         "HighChol": int(high_chol),
-        "Stroke": int(stroke),
+        "Veggies": int(veggies),
         "HeartDiseaseorAttack": int(heart_disease),
         "PhysActivity": int(phys_activity),
         "DiffWalk": int(diff_walk),
